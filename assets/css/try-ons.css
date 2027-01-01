@@ -1,0 +1,292 @@
+:root {
+    color-scheme: light;
+    font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f6f6f7;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.try-on-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.try-on-stat-card {
+    position: relative;
+    display: flex;
+    min-width: 0;
+    min-height: 6.5rem;
+    flex-direction: column;
+    gap: .4rem;
+    overflow: hidden;
+    padding: 1rem 1.25rem 1.75rem;
+    border: 1px solid #dedede;
+    border-radius: .75rem;
+    background: #fff;
+    box-shadow: 0 1px 2px rgb(0 0 0 / 8%);
+}
+
+.try-on-stat-label {
+    color: #616161;
+    font-size: .85rem;
+}
+
+.try-on-stat-value {
+    color: #202223;
+    font-size: clamp(1.5rem, 1.8vw, 2rem);
+    line-height: 1.1;
+    overflow-wrap: anywhere;
+}
+
+.try-on-stat-description {
+    color: #008060;
+    font-size: .8rem;
+}
+
+.try-on-stat-chart {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 1.5rem;
+}
+
+.try-on-stat-chart-area {
+    fill: rgb(0 128 96 / 9%);
+}
+
+.try-on-stat-chart-line {
+    fill: none;
+    stroke: #00a47c;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.25;
+    vector-effect: non-scaling-stroke;
+}
+
+.try-on-stat-card.is-negative .try-on-stat-description {
+    color: #d72c0d;
+}
+
+.try-on-stat-card.is-negative .try-on-stat-chart-area {
+    fill: rgb(215 44 13 / 9%);
+}
+
+.try-on-stat-card.is-negative .try-on-stat-chart-line {
+    stroke: #d72c0d;
+}
+
+.try-on-filter-form {
+    display: grid;
+    gap: 1rem;
+}
+
+.try-on-filter-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    align-items: end;
+    min-width: 0;
+}
+
+.try-on-filter-date-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.try-on-filter-row > s-select {
+    width: 100%;
+    min-width: 0;
+}
+
+.try-on-date-filter {
+    display: grid;
+    gap: .35rem;
+    min-width: 0;
+    color: #303030;
+    font-size: .875rem;
+}
+
+.try-on-date-input {
+    box-sizing: border-box;
+    width: 100%;
+    height: 2rem;
+    min-width: 0;
+    min-height: 2rem;
+    padding: .25rem .75rem;
+    border: 1px solid #8a8a8a;
+    border-radius: .5rem;
+    background: #fff;
+    color: #303030;
+    font: inherit;
+}
+
+.try-on-date-input:focus {
+    border-color: #005bd3;
+    outline: 2px solid #005bd3;
+    outline-offset: 1px;
+}
+
+.try-on-filter-actions {
+    display: flex;
+    gap: .75rem;
+    min-width: 0;
+    margin-top: .25rem;
+}
+
+.try-on-primary {
+    display: flex;
+    min-width: 13rem;
+    align-items: center;
+    gap: .75rem;
+}
+
+.try-on-thumbnails {
+    display: flex;
+    flex: 0 0 auto;
+    gap: .25rem;
+}
+
+.try-on-thumbnail,
+.try-on-image-card img {
+    display: block;
+    border: 1px solid #dedede;
+    border-radius: .5rem;
+    background: #f1f1f1;
+    object-fit: cover;
+}
+
+.try-on-thumbnail {
+    width: 2.5rem;
+    height: 2.5rem;
+}
+
+.try-on-expired-label {
+    color: #616161;
+    font-size: .8rem;
+}
+
+.try-on-empty-state {
+    display: grid;
+    min-height: 14rem;
+    place-content: center;
+    gap: .5rem;
+    padding: 2rem;
+    text-align: center;
+}
+
+.try-on-image-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.try-on-detail-content {
+    display: grid;
+    gap: 1rem;
+}
+
+.try-on-image-card {
+    display: grid;
+    gap: .5rem;
+    margin: 0;
+}
+
+.try-on-image-card img {
+    width: 100%;
+    height: min(28rem, 46vw);
+}
+
+.try-on-image-card figcaption {
+    color: #616161;
+    font-size: .8rem;
+    font-weight: 600;
+}
+
+.try-on-details-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin: 0;
+}
+
+.try-on-details-grid-wide {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.try-on-details-grid div {
+    min-width: 0;
+}
+
+.try-on-details-grid dt {
+    margin-bottom: .35rem;
+    color: #616161;
+    font-size: .78rem;
+    font-weight: 600;
+}
+
+.try-on-details-grid dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.try-on-detail-full {
+    grid-column: 1 / -1;
+}
+
+.try-on-long-text {
+    white-space: pre-wrap;
+}
+
+.try-on-action-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-top: 1.25rem;
+}
+
+@media (max-width: 64rem) {
+    .try-on-stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .try-on-filter-form {
+        gap: 1rem;
+    }
+
+    .try-on-filter-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 48rem) {
+    .try-on-filter-form,
+    .try-on-stats-grid,
+    .try-on-filter-row,
+    .try-on-image-gallery,
+    .try-on-details-grid,
+    .try-on-details-grid-wide {
+        grid-template-columns: 1fr;
+    }
+
+    .try-on-image-card img {
+        height: auto;
+        max-height: 32rem;
+    }
+
+    .try-on-detail-full {
+        grid-column: auto;
+    }
+}
+
+.noguess-admin .try-on-stats-grid,
+.noguess-admin [data-room-intelligence] { max-width: 72rem; }
+.noguess-admin .try-on-stat-card { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; }

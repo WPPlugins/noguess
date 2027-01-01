@@ -1,0 +1,14 @@
+# Copyright (C) 2026 NoGuess
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: NoGuess 1.0.0\n"
+"Report-Msgid-Bugs-To: https://noguess.co/\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: noguess\n"
+
+msgid "NoGuess requires WooCommerce to be installed and active."
+msgstr ""

@@ -1,0 +1,354 @@
+[data-room-intelligence],
+[data-room-intelligence] * {
+    box-sizing: border-box;
+}
+
+[data-room-intelligence] .try-on-stats-grid {
+    margin-top: 1rem;
+}
+
+[data-room-intelligence] .try-on-stat-card {
+    min-height: 0;
+    padding-bottom: 1rem;
+}
+
+.room-loading {
+    margin: 0 0 1rem;
+    color: #616161;
+}
+
+.room-presets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+.room-preset,
+.room-text-button,
+.room-chip,
+.room-chart-row {
+    font: inherit;
+}
+
+.room-preset {
+    min-height: 2rem;
+    border: 1px solid #8a8a8a;
+    border-radius: 999px;
+    background: #fff;
+    color: #303030;
+    cursor: pointer;
+    padding: .25rem .75rem;
+}
+
+.room-preset[aria-pressed="true"] {
+    border-color: #008060;
+    background: #f1f8f5;
+    color: #008060;
+    font-weight: 650;
+}
+
+.room-validation {
+    margin: .75rem 0 0;
+    color: #8e1f0b;
+}
+
+.room-recommendation-toolbar {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 1rem;
+}
+
+.room-recommendation-grid,
+.room-chart-grid,
+.room-gallery,
+.room-gallery-filters {
+    display: grid;
+    gap: 1rem;
+}
+
+.room-recommendation-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.room-recommendation-card,
+.room-chart,
+.room-card {
+    min-width: 0;
+    border: 1px solid #dedede;
+    border-radius: .75rem;
+    background: #fff;
+}
+
+.room-recommendation-card,
+.room-chart {
+    display: flex;
+    flex-direction: column;
+    gap: .75rem;
+    padding: 1rem;
+}
+
+.room-recommendation-card h3,
+.room-card h3,
+.room-chart h3 {
+    margin: 0;
+    font-size: .95rem;
+}
+
+.room-recommendation-card p,
+.room-chart-meta,
+.room-gallery-summary,
+.room-note,
+.room-card p,
+.room-card dd {
+    margin: 0;
+    color: #616161;
+    line-height: 1.45;
+}
+
+.room-text-button,
+.room-chip {
+    border: 0;
+    background: transparent;
+    color: #005bd3;
+    cursor: pointer;
+    padding: 0;
+}
+
+.room-text-button {
+    margin-top: .75rem;
+    font-weight: 650;
+}
+
+.room-note {
+    display: grid;
+    gap: .35rem;
+    margin: 1rem 0;
+    padding: .85rem 1rem;
+    border-radius: .75rem;
+    background: #f6f6f7;
+}
+
+.room-note-meta,
+.room-gallery-summary,
+.room-chart-meta {
+    font-size: .8rem;
+}
+
+.room-chart-grid,
+.room-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-bottom: 1rem;
+}
+
+.room-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.room-chart-list {
+    display: grid;
+    max-height: 20rem;
+    gap: .35rem;
+    overflow-y: auto;
+}
+
+.room-chart-row {
+    display: grid;
+    gap: .35rem;
+    width: 100%;
+    border: 0;
+    border-radius: .5rem;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    padding: .4rem .45rem;
+    text-align: left;
+}
+
+.room-chart-row[aria-pressed="true"] {
+    background: #f1f8f5;
+    box-shadow: inset 0 0 0 1px #b7e1d1;
+}
+
+.room-chart-label,
+.room-card-meta,
+.room-active-filters {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+}
+
+.room-swatch {
+    width: .75rem;
+    height: .75rem;
+    flex: 0 0 auto;
+    border: 1px solid #c9cccf;
+    border-radius: 50%;
+}
+
+.room-bar {
+    display: block;
+    height: .45rem;
+    overflow: hidden;
+    border-radius: 999px;
+    background: #e3e3e3;
+}
+
+.room-bar > span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: #008060;
+}
+
+.room-chart-row[aria-pressed="true"] .room-bar > span {
+    background: #004c3f;
+}
+
+.room-explore-toolbar {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.room-gallery-filters {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin-bottom: 1rem;
+}
+
+.room-select {
+    display: grid;
+    gap: .35rem;
+    min-width: 0;
+    color: #303030;
+    font-size: .875rem;
+}
+
+.room-select select {
+    box-sizing: border-box;
+    width: 100%;
+    height: 2rem;
+    border: 1px solid #8a8a8a;
+    border-radius: .5rem;
+    background: #fff;
+    color: inherit;
+    font: inherit;
+}
+
+.room-active-filters {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    margin-bottom: .75rem;
+}
+
+.room-chip {
+    border: 1px solid #dedede;
+    border-radius: 999px;
+    background: #f6f6f7;
+    color: #303030;
+    padding: .25rem .7rem;
+}
+
+.room-gallery-empty {
+    margin: 0;
+    color: #616161;
+}
+
+.room-card {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.room-photo,
+.room-photo-missing {
+    aspect-ratio: 4 / 3;
+    width: 100%;
+    max-width: 100%;
+}
+
+.room-photo {
+    object-fit: contain;
+    background: #f6f6f7;
+}
+
+.room-photo-missing {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background: #f6f6f7;
+    color: #616161;
+    text-align: center;
+}
+
+.room-card-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: .75rem;
+    padding: 1rem;
+}
+
+.room-card dl {
+    display: grid;
+    gap: .55rem;
+    margin: 0;
+}
+
+.room-card dt {
+    color: #616161;
+    font-size: .75rem;
+}
+
+.room-card-body s-link,
+.room-card-body a {
+    margin-top: auto;
+}
+
+.room-try-on-list {
+    display: flex;
+    flex-direction: column;
+    gap: .35rem;
+    margin-top: auto;
+}
+
+.room-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: .75rem;
+    margin-top: 1rem;
+}
+
+@media (max-width: 64rem) {
+    .room-recommendation-grid,
+    .room-gallery,
+    .room-gallery-filters {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 48rem) {
+    .room-recommendation-grid,
+    .room-chart-grid,
+    .room-gallery,
+    .room-gallery-filters {
+        grid-template-columns: 1fr;
+    }
+}

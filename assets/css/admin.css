@@ -1,0 +1,23 @@
+.noguess-admin .noguess-lead {
+	max-width: 46rem;
+}
+
+.noguess-admin .noguess-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	margin: 1.25rem 0;
+	max-width: 52rem;
+	padding: 1.25rem 1.5rem;
+}
+
+.noguess-admin .noguess-health {
+	margin-left: 1.25rem;
+}
+
+.noguess-admin .noguess-json {
+	background: #f6f7f7;
+	max-height: 28rem;
+	overflow: auto;
+	padding: 1rem;
+}
